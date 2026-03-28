@@ -1,0 +1,172 @@
+match_file,date,season,player,runs,balls,dismissed,match_number,phase
+598014.yaml,2013-04-14,2013,Sanju Samson,27,23,0,1,First 5
+598036.yaml,2013-04-29,2013,Sanju Samson,63,41,1,2,First 5
+598043.yaml,2013-05-03,2013,Sanju Samson,40,36,1,3,First 5
+598047.yaml,2013-05-05,2013,Sanju Samson,10,6,1,4,First 5
+598052.yaml,2013-05-09,2013,Sanju Samson,47,33,0,5,First 5
+598058.yaml,2013-05-12,2013,Sanju Samson,0,5,1,6,Rest
+598063.yaml,2013-05-15,2013,Sanju Samson,4,4,1,7,Rest
+598065.yaml,2013-05-17,2013,Sanju Samson,5,7,1,8,Rest
+598071.yaml,2013-05-22,2013,Sanju Samson,10,21,1,9,Rest
+598072.yaml,2013-05-24,2013,Sanju Samson,0,2,1,10,Rest
+729285.yaml,2014-04-18,2014,Sanju Samson,3,9,1,1,First 5
+729291.yaml,2014-04-20,2014,Sanju Samson,52,34,1,2,First 5
+729297.yaml,2014-04-23,2014,Sanju Samson,16,16,1,3,First 5
+729305.yaml,2014-04-26,2014,Sanju Samson,2,6,1,4,First 5
+729315.yaml,2014-04-29,2014,Sanju Samson,20,19,1,5,First 5
+733975.yaml,2014-05-03,2014,Sanju Samson,34,28,1,6,Rest
+733979.yaml,2014-05-05,2014,Sanju Samson,37,31,1,7,Rest
+733989.yaml,2014-05-08,2014,Sanju Samson,16,16,1,8,Rest
+733999.yaml,2014-05-11,2014,Sanju Samson,13,8,1,9,Rest
+734011.yaml,2014-05-15,2014,Sanju Samson,40,25,1,10,Rest
+734017.yaml,2014-05-19,2014,Sanju Samson,2,5,1,11,Rest
+734033.yaml,2014-05-23,2014,Sanju Samson,30,29,1,12,Rest
+734041.yaml,2014-05-25,2014,Sanju Samson,74,47,1,13,Rest
+829709.yaml,2015-04-10,2015,Sanju Samson,5,6,1,1,First 5
+829715.yaml,2015-04-12,2015,Sanju Samson,11,12,1,2,First 5
+829721.yaml,2015-04-14,2015,Sanju Samson,17,16,1,3,First 5
+829727.yaml,2015-04-16,2015,Sanju Samson,26,30,1,4,First 5
+829741.yaml,2015-04-21,2015,Sanju Samson,5,2,0,5,First 5
+829749.yaml,2015-04-24,2015,Sanju Samson,4,7,1,6,Rest
+829769.yaml,2015-05-01,2015,Sanju Samson,76,46,1,7,Rest
+829787.yaml,2015-05-07,2015,Sanju Samson,21,10,1,8,Rest
+829797.yaml,2015-05-10,2015,Sanju Samson,26,17,1,9,Rest
+829811.yaml,2015-05-16,2015,Sanju Samson,8,9,1,10,Rest
+829819.yaml,2015-05-20,2015,Sanju Samson,5,8,1,11,Rest
+980903.yaml,2016-04-10,2016,Sanju Samson,15,13,1,1,First 5
+980913.yaml,2016-04-15,2016,Sanju Samson,33,32,1,2,First 5
+980921.yaml,2016-04-17,2016,Sanju Samson,9,14,1,3,First 5
+980933.yaml,2016-04-23,2016,Sanju Samson,60,48,1,4,First 5
+980945.yaml,2016-04-27,2016,Sanju Samson,1,6,1,5,First 5
+980951.yaml,2016-04-30,2016,Sanju Samson,15,15,1,6,Rest
+980961.yaml,2016-05-03,2016,Sanju Samson,19,13,0,7,Rest
+980965.yaml,2016-05-05,2016,Sanju Samson,20,17,1,8,Rest
+980971.yaml,2016-05-07,2016,Sanju Samson,49,35,1,9,Rest
+980983.yaml,2016-05-12,2016,Sanju Samson,34,26,0,10,Rest
+980993.yaml,2016-05-15,2016,Sanju Samson,6,11,0,11,Rest
+980997.yaml,2016-05-17,2016,Sanju Samson,10,13,1,12,Rest
+981003.yaml,2016-05-20,2016,Sanju Samson,3,4,0,13,Rest
+981011.yaml,2016-05-22,2016,Sanju Samson,17,12,1,14,Rest
+1082595.yaml,2017-04-08,2017,Sanju Samson,13,12,1,1,First 5
+1082599.yaml,2017-04-11,2017,Sanju Samson,102,63,1,2,First 5
+1082605.yaml,2017-04-15,2017,Sanju Samson,19,18,1,3,First 5
+1082608.yaml,2017-04-17,2017,Sanju Samson,39,25,1,4,First 5
+1082611.yaml,2017-04-19,2017,Sanju Samson,42,33,1,5,First 5
+1082614.yaml,2017-04-22,2017,Sanju Samson,9,6,1,6,Rest
+1082622.yaml,2017-04-28,2017,Sanju Samson,60,38,1,7,Rest
+1082626.yaml,2017-04-30,2017,Sanju Samson,5,14,1,8,Rest
+1082630.yaml,2017-05-02,2017,Sanju Samson,24,19,1,9,Rest
+1082632.yaml,2017-05-04,2017,Sanju Samson,61,31,1,10,Rest
+1082635.yaml,2017-05-06,2017,Sanju Samson,0,1,1,11,Rest
+1082640.yaml,2017-05-10,2017,Sanju Samson,10,7,1,12,Rest
+1082642.yaml,2017-05-12,2017,Sanju Samson,2,4,0,13,Rest
+1082646.yaml,2017-05-14,2017,Sanju Samson,0,2,1,14,Rest
+1136564.yaml,2018-04-09,2018,Sanju Samson,49,42,1,1,First 5
+1136566.yaml,2018-04-11,2018,Sanju Samson,37,22,1,2,First 5
+1136571.yaml,2018-04-15,2018,Sanju Samson,92,45,0,3,First 5
+1136575.yaml,2018-04-18,2018,Sanju Samson,7,8,1,4,First 5
+1136577.yaml,2018-04-20,2018,Sanju Samson,2,3,1,5,First 5
+1136581.yaml,2018-04-22,2018,Sanju Samson,52,39,1,6,Rest
+1136588.yaml,2018-04-29,2018,Sanju Samson,40,30,1,7,Rest
+1136592.yaml,2018-05-02,2018,Sanju Samson,3,5,1,8,Rest
+1136598.yaml,2018-05-06,2018,Sanju Samson,28,23,1,9,Rest
+1136600.yaml,2018-05-08,2018,Sanju Samson,22,18,1,10,Rest
+1136603.yaml,2018-05-11,2018,Sanju Samson,21,22,1,11,Rest
+1136607.yaml,2018-05-13,2018,Sanju Samson,26,14,1,12,Rest
+1136609.yaml,2018-05-15,2018,Sanju Samson,12,10,1,13,Rest
+1136613.yaml,2018-05-19,2018,Sanju Samson,0,1,1,14,Rest
+1136618.yaml,2018-05-23,2018,Sanju Samson,50,38,1,15,Rest
+1175359.yaml,2019-03-25,2019,Sanju Samson,30,25,1,1,First 5
+1175363.yaml,2019-03-29,2019,Sanju Samson,102,55,0,2,First 5
+1175367.yaml,2019-03-31,2019,Sanju Samson,8,10,1,3,First 5
+1178400.yaml,2019-04-11,2019,Sanju Samson,6,6,1,4,First 5
+1178402.yaml,2019-04-13,2019,Sanju Samson,31,26,1,5,First 5
+1178407.yaml,2019-04-16,2019,Sanju Samson,27,21,1,6,Rest
+1178411.yaml,2019-04-20,2019,Sanju Samson,35,19,1,7,Rest
+1178418.yaml,2019-04-25,2019,Sanju Samson,22,15,1,8,Rest
+1178420.yaml,2019-04-27,2019,Sanju Samson,48,32,0,9,Rest
+1178424.yaml,2019-04-30,2019,Sanju Samson,28,13,1,10,Rest
+1178428.yaml,2019-05-04,2019,Sanju Samson,5,8,1,11,Rest
+1216496.yaml,2020-09-22,2020,Sanju Samson,74,32,1,1,First 5
+1216527.yaml,2020-09-27,2020,Sanju Samson,85,42,1,2,First 5
+1216504.yaml,2020-09-30,2020,Sanju Samson,8,9,1,3,First 5
+1216514.yaml,2020-10-03,2020,Sanju Samson,4,3,1,4,First 5
+1216511.yaml,2020-10-06,2020,Sanju Samson,0,3,1,5,First 5
+1216500.yaml,2020-10-09,2020,Sanju Samson,5,9,1,6,Rest
+1216507.yaml,2020-10-11,2020,Sanju Samson,26,25,1,7,Rest
+1216543.yaml,2020-10-14,2020,Sanju Samson,25,18,1,8,Rest
+1216522.yaml,2020-10-17,2020,Sanju Samson,9,6,1,9,Rest
+1216533.yaml,2020-10-19,2020,Sanju Samson,0,3,1,10,Rest
+1216518.yaml,2020-10-22,2020,Sanju Samson,36,26,1,11,Rest
+1216541.yaml,2020-10-25,2020,Sanju Samson,54,31,0,12,Rest
+1216537.yaml,2020-10-30,2020,Sanju Samson,48,25,0,13,Rest
+1216530.yaml,2020-11-01,2020,Sanju Samson,1,4,1,14,Rest
+1254061.yaml,2021-04-12,2021,Sanju Samson,119,63,1,1,First 5
+1254064.yaml,2021-04-15,2021,Sanju Samson,4,3,1,2,First 5
+1254069.yaml,2021-04-19,2021,Sanju Samson,1,5,1,3,First 5
+1254073.yaml,2021-04-22,2021,Sanju Samson,21,18,1,4,First 5
+1254075.yaml,2021-04-24,2021,Sanju Samson,42,41,0,5,First 5
+1254081.yaml,2021-04-29,2021,Sanju Samson,42,27,1,6,Rest
+1254085.yaml,2021-05-02,2021,Sanju Samson,48,33,1,7,Rest
+1254111.yaml,2021-09-21,2021,Sanju Samson,4,5,1,8,Rest
+1254097.yaml,2021-09-25,2021,Sanju Samson,70,53,0,9,Rest
+1254100.yaml,2021-09-27,2021,Sanju Samson,82,57,1,10,Rest
+1254103.yaml,2021-09-29,2021,Sanju Samson,19,15,1,11,Rest
+1254089.yaml,2021-10-02,2021,Sanju Samson,28,24,1,12,Rest
+1254093.yaml,2021-10-05,2021,Sanju Samson,3,6,1,13,Rest
+1254106.yaml,2021-10-07,2021,Sanju Samson,1,4,1,14,Rest
+1304051.yaml,2022-03-29,2022,Sanju Samson,55,27,1,1,First 5
+1304055.yaml,2022-04-02,2022,Sanju Samson,30,21,1,2,First 5
+1304059.yaml,2022-04-05,2022,Sanju Samson,8,8,1,3,First 5
+1304066.yaml,2022-04-10,2022,Sanju Samson,13,12,1,4,First 5
+1304070.yaml,2022-04-14,2022,Sanju Samson,11,11,1,5,First 5
+1304076.yaml,2022-04-18,2022,Sanju Samson,38,19,1,6,Rest
+1304080.yaml,2022-04-22,2022,Sanju Samson,46,19,0,7,Rest
+1304085.yaml,2022-04-26,2022,Sanju Samson,27,21,1,8,Rest
+1304090.yaml,2022-04-30,2022,Sanju Samson,16,7,1,9,Rest
+1304093.yaml,2022-05-02,2022,Sanju Samson,54,49,1,10,Rest
+1304098.yaml,2022-05-07,2022,Sanju Samson,23,12,1,11,Rest
+1304104.yaml,2022-05-11,2022,Sanju Samson,6,4,1,12,Rest
+1304109.yaml,2022-05-15,2022,Sanju Samson,32,24,1,13,Rest
+1304114.yaml,2022-05-20,2022,Sanju Samson,15,20,1,14,Rest
+1312197.yaml,2022-05-24,2022,Sanju Samson,47,26,1,15,Rest
+1312199.yaml,2022-05-27,2022,Sanju Samson,23,21,1,16,Rest
+1312200.yaml,2022-05-29,2022,Sanju Samson,14,11,1,17,Rest
+1359478.yaml,2023-04-02,2023,Sanju Samson,55,32,1,1,First 5
+1359482.yaml,2023-04-05,2023,Sanju Samson,42,25,1,2,First 5
+1359485.yaml,2023-04-08,2023,Sanju Samson,0,4,1,3,First 5
+1359491.yaml,2023-04-12,2023,Sanju Samson,0,2,1,4,First 5
+1359497.yaml,2023-04-16,2023,Sanju Samson,60,32,1,5,First 5
+1359500.yaml,2023-04-19,2023,Sanju Samson,2,4,0,6,Rest
+1359506.yaml,2023-04-23,2023,Sanju Samson,22,15,1,7,Rest
+1359511.yaml,2023-04-27,2023,Sanju Samson,17,17,1,8,Rest
+1359516.yaml,2023-04-30,2023,Sanju Samson,14,10,1,9,Rest
+1359522.yaml,2023-05-05,2023,Sanju Samson,30,20,1,10,Rest
+1359526.yaml,2023-05-07,2023,Sanju Samson,66,38,0,11,Rest
+1359530.yaml,2023-05-11,2023,Sanju Samson,48,29,0,12,Rest
+1359534.yaml,2023-05-14,2023,Sanju Samson,4,5,1,13,Rest
+1359540.yaml,2023-05-19,2023,Sanju Samson,2,3,1,14,Rest
+1422122.yaml,2024-03-24,2024,Sanju Samson,82,52,0,1,First 5
+1422127.yaml,2024-03-28,2024,Sanju Samson,15,14,1,2,First 5
+1422132.yaml,2024-04-01,2024,Sanju Samson,12,10,1,3,First 5
+1422137.yaml,2024-04-06,2024,Sanju Samson,69,42,1,4,First 5
+1426262.yaml,2024-04-10,2024,Sanju Samson,68,38,0,5,First 5
+1426265.yaml,2024-04-13,2024,Sanju Samson,18,14,1,6,Rest
+1426269.yaml,2024-04-16,2024,Sanju Samson,12,8,1,7,Rest
+1426276.yaml,2024-04-22,2024,Sanju Samson,38,28,0,8,Rest
+1426282.yaml,2024-04-27,2024,Sanju Samson,71,33,0,9,Rest
+1426288.yaml,2024-05-02,2024,Sanju Samson,0,3,1,10,Rest
+1426294.yaml,2024-05-07,2024,Sanju Samson,86,46,1,11,Rest
+1426299.yaml,2024-05-12,2024,Sanju Samson,15,19,1,12,Rest
+1426303.yaml,2024-05-15,2024,Sanju Samson,18,15,1,13,Rest
+1426310.yaml,2024-05-22,2024,Sanju Samson,17,13,0,14,Rest
+1426311.yaml,2024-05-24,2024,Sanju Samson,10,11,1,15,Rest
+1473439.yaml,2025-03-23,2025,Sanju Samson,66,37,1,1,First 5
+1473443.yaml,2025-03-26,2025,Sanju Samson,13,11,1,2,First 5
+1473448.yaml,2025-03-30,2025,Sanju Samson,20,16,1,3,First 5
+1473455.yaml,2025-04-05,2025,Sanju Samson,38,26,1,4,First 5
+1473460.yaml,2025-04-09,2025,Sanju Samson,41,28,1,5,First 5
+1473465.yaml,2025-04-13,2025,Sanju Samson,15,19,1,6,Rest
+1473469.yaml,2025-04-16,2025,Sanju Samson,31,19,1,7,Rest
+1473497.yaml,2025-05-18,2025,Sanju Samson,20,16,1,8,Rest
+1473500.yaml,2025-05-20,2025,Sanju Samson,41,31,1,9,Rest
